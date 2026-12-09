@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RAFIQ.Core/RAFIQ.Core.csproj" />
+  <Project Path="RAFIQ.Desktop/RAFIQ.Desktop.csproj" />
+  <Project Path="RAFIQ.NetworkServer/RAFIQ.NetworkServer.csproj" />
+  <Project Path="RAFIQ.Services/RAFIQ.Services.csproj" />
+</Solution>
